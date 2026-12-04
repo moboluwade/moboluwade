@@ -11,12 +11,11 @@
 
 ### Here's a couple of things about me:
 - 😄 **Pronouns**: He/Him  
-- 🔭 I’m currently working on my **portfolio** and building stuff I think is neat  
-- 🌱 I’m building with **React** and **Nextjs** for performant web apps  
-- 💻 Contributing to software with **Typescript**, **Rust**, **Go**, and **Python**  
-- ⚡ Fun fact: I'm hoping to learn **2D game development**... maybe. Phaser might be a good start. Also, I don't use Vim btw (...yet)  
-- 🎓 A Graduate Engineer from **University of Ilorin**  
-- 🌍 OBJECTIVE: Increase the average user's screentime.👌🏾
+- 🌱 Building performant web apps with **React**, **Next.js** and **TypeScript**, and getting deeper into **DevOps** (CI/CD, cloud servers, monitoring)  
+- 💻 Also writing **Python**, **Go** and **Rust**  
+- ⚡ Fun fact: I'm hoping to learn **2D game development**... maybe. Phaser might be a good start.
+- 🎓 A Graduate Engineer 
+- 🌍 OBJECTIVE: Build products that people stay on.👌🏾
 
 ---
 
@@ -37,16 +36,21 @@
   <a href="#"><img src="https://img.shields.io/badge/-Node_js-3C873A?style=for-the-badge&labelColor=black&logo=node.js&logoColor=3C873A" alt="Node.js Badge" /></a>
   <a href="#"><img src="https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB" alt="Express.js Badge" /></a>
   <a href="#"><img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI Badge" /></a>
+  <a href="#"><img src="https://img.shields.io/badge/fastify-%23000000.svg?style=for-the-badge&logo=fastify&logoColor=white" alt="Fastify Badge" /></a>
   <a href="#"><img src="https://img.shields.io/badge/langchain-%234B3261.svg?style=for-the-badge&logo=openai&logoColor=white" alt="Langchain Badge" /></a>
   <a href="#"><img src="https://img.shields.io/badge/uv-%23212121.svg?style=for-the-badge&logo=astral&logoColor=white" alt="UV by Astral Badge" /></a>
   <a href="#"><img src="https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white" alt="Vite Badge" /></a>
   <a href="#"><img src="https://img.shields.io/badge/git%20-%23F05032.svg?&style=for-the-badge&labelColor=black&logo=git&logoColor=white" alt="Git Badge" /></a>
-  <a href="#"><img src="https://img.shields.io/badge/fastify-%23000000.svg?style=for-the-badge&logo=fastify&logoColor=white" alt="Fastify Badge" /></a>
   <a href="#"><img src="https://img.shields.io/badge/framer--motion-%23000000?style=for-the-badge&logo=framer&logoColor=white" alt="Framer Motion Badge" /></a>
   <a href="#"><img src="https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind CSS Badge" /></a>
-  <a href="#"><img src="https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white" alt="Nginx Badge" /></a>
-  <a href="#"><img src="https://img.shields.io/badge/pm2-%23000000.svg?style=for-the-badge&logo=pm2&logoColor=white" alt="PM2 Badge" /></a>
+  <a href="#"><img src="https://img.shields.io/badge/postgresql-%234169E1.svg?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL Badge" /></a>
   <a href="#"><img src="https://img.shields.io/badge/aws-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white" alt="AWS Badge" /></a>
+  <a href="#"><img src="https://img.shields.io/badge/docker-%232496ED.svg?style=for-the-badge&logo=docker&logoColor=white" alt="Docker Badge" /></a>
+  <a href="#"><img src="https://img.shields.io/badge/github%20actions-%232088FF.svg?style=for-the-badge&logo=github-actions&logoColor=white" alt="GitHub Actions Badge" /></a>
+  <a href="#"><img src="https://img.shields.io/badge/caddy-%231F88C0.svg?style=for-the-badge&logo=caddy&logoColor=white" alt="Caddy Badge" /></a>
+  <a href="#"><img src="https://img.shields.io/badge/prometheus-%23E6522C.svg?style=for-the-badge&logo=prometheus&logoColor=white" alt="Prometheus Badge" /></a>
+  <a href="#"><img src="https://img.shields.io/badge/grafana-%23F46800.svg?style=for-the-badge&logo=grafana&logoColor=white" alt="Grafana Badge" /></a>
+  <a href="#"><img src="https://img.shields.io/badge/sentry-%23362D59.svg?style=for-the-badge&logo=sentry&logoColor=white" alt="Sentry Badge" /></a>
   <a href="#"><img src="https://img.shields.io/badge/zod-%23c026d3.svg?style=for-the-badge&logo=zod&logoColor=white" alt="Zod Badge" /></a>
   <a href="#"><img src="https://img.shields.io/badge/zustand-%23000000.svg?style=for-the-badge&logo=zustand&logoColor=white" alt="Zustand Badge" /></a>
 </div>
@@ -54,7 +58,6 @@
 
 #### Getting Better At:
 <div>
-  <a href="#"><img src="https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL Badge" /></a>
   <a href="#"><img src="https://img.shields.io/badge/Rust-%23000000.svg?style=for-the-badge&logo=rust&logoColor=white" alt="Rust Badge" /></a>
   <a href="#"><img src="https://img.shields.io/badge/Go-%2300add8.svg?style=for-the-badge&logo=go&logoColor=white" alt="Go Badge" /></a>
   <a href="#"><img src="https://img.shields.io/badge/Web%20Standards-%2300add8.svg?style=for-the-badge&logo=html5&logoColor=white" alt="Web Standards Badge" /></a>
